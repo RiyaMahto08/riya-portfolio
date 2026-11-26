@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#FAFAFC] text-[#17172B] min-h-screen overflow-x-hidden;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Clean modern light scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAFAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9D6E5;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B9B4D0;
+}
+
+/* Premium Light Theme Cards */
+.glass-panel {
+  background: #FFFFFF;
+  border: 1px solid #EAE8F0;
+  box-shadow: 0 4px 20px -2px rgba(23, 23, 43, 0.04);
+}
+
+.glass-panel-hover {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  border-color: #D6D0F2;
+  box-shadow: 0 12px 32px -4px rgba(118, 85, 232, 0.12), 0 4px 12px -2px rgba(23, 23, 43, 0.03);
+  transform: translateY(-2px);
+}
+
+/* Subtle violet to blue text gradient */
+.text-gradient {
+  background: linear-gradient(135deg, #7655E8 0%, #5799EF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
